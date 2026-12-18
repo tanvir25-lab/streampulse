@@ -1,0 +1,10 @@
+name = "aetherstream-live-tv"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "dist"
+
+# Bind your Cloudflare D1 database as "DB" in the Cloudflare Dashboard
+# or uncomment and set your database_id below for Wrangler CLI deploys:
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "aetherstream-db"
+# database_id = "YOUR_D1_DATABASE_ID"

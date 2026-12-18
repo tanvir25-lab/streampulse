@@ -1,0 +1,6 @@
+{
+  "name": "AetherStream Live TV",
+  "description": "Professional live television streaming platform with M3U/M3U8 playlist management, HLS adaptive playback, and secure broadcast administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
